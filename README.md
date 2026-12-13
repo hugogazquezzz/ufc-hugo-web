@@ -1,30 +1,67 @@
 # ufc-hugo-web
-An unofficial UFC fan website featuring fighters, champions, events and information about the world of mixed martial arts.
+UFC
 
-UFC - Ultimate Fighting Championship
+Official UFC website in Spain
 
-About the project
+WHAT IS THE UFC?
 
-This website is an unofficial fan page dedicated to the UFC (Ultimate Fighting Championship). It provides information about the world of mixed martial arts, fighters, champions and events.
+The UFC, or "Ultimate Fighting Championship", is a sports organization that organizes professional mixed martial arts (MMA) fights. Fighters from all over the world compete using different fighting techniques, such as boxing, kickboxing, wrestling, and Brazilian jiu-jitsu. The fights usually take place inside an octagon, an eight-sided cage designed for this sport.
 
-Purpose
+HISTORY OF THE ORGANIZATION
 
-The purpose of this project is to create an informative and attractive website about UFC using HTML and CSS.
+The UFC (Ultimate Fighting Championship) was founded in 1993 in the United States with the aim of bringing fighters from different martial arts disciplines together to discover which fighting styles were the most effective in competition. In its early years, participants came from sports such as boxing, karate, judo, wrestling, and Brazilian jiu-jitsu. The first UFC event took place on November 12, 1993, in Denver, Colorado. At that time, competitions had far fewer rules than they do today, and fighters with very different fighting styles faced each other. One of the main stars of those early events was Royce Gracie, a Brazilian jiu-jitsu fighter who surprised the audience by defeating larger opponents using takedowns and submission techniques.
 
-Target audience
+WEIGHT CLASSES AND CHAMPIONS
 
-The website is aimed at UFC fans and people interested in mixed martial arts.
+MEN'S DIVISION
 
-Design decisions
+Flyweight (56.7 kg) - Joshua Van
 
-* Black background and red details: These colours represent the UFC style and create a strong sports atmosphere.
-* Gold details: Gold is used to highlight important elements and give the website a championship feel.
-* Simple layout: The content is organised to make the website easy to navigate.
+Bantamweight (61.2 kg) - Petr Yan
 
-Website
+Featherweight (65.8 kg) - Alexander Volkanovski
 
-Visit the published website: https://hugogazquezzz.github.io/ufc-hugo-web/
+Lightweight (70.3 kg) - Justin Gaethje
 
-Credits
+Welterweight (77.1 kg) - Islam Makhachev
 
-UFC is a registered brand. This is an unofficial educational fan project and is not affiliated with or endorsed by the UFC. Images and information belong to their respective owners.
+WOMEN'S DIVISION
+
+Strawweight (52 kg) - Mackenzie Dern
+
+Flyweight (57 kg) - Natalia Silva
+
+Bantamweight (62 kg) - Kayla Harrison
+
+CHAMPIONSHIP BELTS
+
+Ilia Topuria Islam Makhachev Jon Jones
+LATEST EVENT: UFC FIGHT NIGHT 294
+
+UFC 308
+Doha (Qatar)
+
+65.8 kg
+
+Fight for the international lightweight title
+
+FULL FIGHT: https://youtu.be/nGcK0ilhu9c?si=_ZKEBJT_R0DF6FFO
+
+UFC PROFESSIONAL TRAINING CENTER
+
+UFC gym
+TRAINING CENTER LOCATION
+
+LOCATION OF THE TRAINING CENTER
+
+6650 S Torrey Pines Dr, Las Vegas, NV 89118, USA
+
+
+WATCH A UFC FIGHT
+
+Watch the video below:
+
+
+Website visits
+
+ Website visit counter
